@@ -1,5 +1,5 @@
 ---
-import { links, navItems, site, upstream } from '../data/site';
+import { links, site, upstream } from '../data/site';
 import Logo from './Logo.astro';
 
 const community = [
@@ -22,14 +22,14 @@ const year = new Date().getFullYear();
 ---
 
 <footer class="border-t border-ink-800 bg-ink-900/50">
-  <div class="shell py-14">
+  <div class="shell py-10 sm:py-14">
     {/*
       原来是 3 列（1.4fr / 1fr / 1fr）且全部左对齐，右半边约 70% 是空的：
       导航列文字只占 56px，社区列结束于 x=1150，右侧再空 170px。
       现在改成 4 列等宽，三列统一为无注释的单行链接。
     */}
-    <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-      <div>
+    <div class="grid gap-8 sm:gap-10 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="sm:col-span-2 lg:col-span-1">
         <div class="flex items-center gap-2.5">
           <span class="grid size-8 place-items-center rounded-lg bg-ink-850 ring-1 ring-ink-700">
             <Logo class="size-5" />
@@ -44,24 +44,6 @@ const year = new Date().getFullYear();
           <span class="chip">自托管优先</span>
         </div>
       </div>
-
-      <nav aria-label="页面导航">
-        <h2 class="text-sm font-medium text-ink-100">页面</h2>
-        <ul class="mt-4 space-y-0.5">
-          {
-            navItems.map((item) => (
-              <li>
-                <a
-                  href={item.href}
-                  class="flex min-h-7 items-center text-sm text-ink-300 transition-colors hover:text-brand-300"
-                >
-                  {item.label}
-                </a>
-              </li>
-            ))
-          }
-        </ul>
-      </nav>
 
       <nav aria-label="资源链接">
         <h2 class="text-sm font-medium text-ink-100">资源</h2>
