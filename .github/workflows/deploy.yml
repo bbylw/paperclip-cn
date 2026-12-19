@@ -37,7 +37,7 @@ jobs:
       - name: Lint（Biome）
         run: bun run lint
 
-      - name: 类型检查（astro check）
+      - name: 类型检查（tsc）
         run: bun run typecheck
 
       - name: 生产构建
