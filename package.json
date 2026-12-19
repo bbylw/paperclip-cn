@@ -6,15 +6,15 @@
   "description": "Paperclip 社区中文翻译站（非官方）—— 用来管理工作型 AI 智能体的开源编排平台",
   "license": "MIT",
   "engines": {
-    "node": ">=22.12.0"
+    "node": ">=22.23.4"
   },
-  "packageManager": "bun@1.4.2",
+  "packageManager": "bun@1.5.0",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "typecheck": "tsc --noEmit",
-    "check": "tsc --noEmit && astro build",
+    "typecheck": "astro check",
+    "check": "astro check && astro build",
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
     "format": "biome format --write .",
@@ -32,6 +32,6 @@
     "@biomejs/biome": "^2.6.11",
     "@tailwindcss/vite": "^4.3.5",
     "tailwindcss": "^4.3.5",
-    "typescript": "7.1.2"
+    "typescript": "6.0.3"
   }
 }
