@@ -6,7 +6,7 @@
   <a href="#quickstart"><strong>快速开始</strong></a> &middot;
   <a href="https://docs.paperclip.ing"><strong>文档</strong></a> &middot;
   <a href="https://github.com/paperclipai/paperclip"><strong>GitHub</strong></a> &middot;
-  <a href="https://discord.gg/m4HZY7xNG3"><strong>Discord</strong></a> &middot;
+  <a href="https://discord.gg/paperclipai"><strong>Discord</strong></a> &middot;
   <a href="https://x.com/papercliping"><strong>Twitter</strong></a> &middot;
   <a href="https://paperclip.ing"><strong>官网</strong></a>
 </p>
@@ -15,7 +15,7 @@
   <a href="https://github.com/paperclipai/paperclip/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License" /></a>
   <a href="https://github.com/paperclipai/paperclip/stargazers"><img src="https://img.shields.io/github/stars/paperclipai/paperclip?style=flat" alt="Stars" /></a>
   <a href="https://www.star-history.com/paperclipai/paperclip"><img src="https://api.star-history.com/badge?repo=paperclipai/paperclip" alt="Star History Rank" /></a>
-  <a href="https://discord.gg/m4HZY7xNG3"><img src="https://img.shields.io/badge/discord-join-7289da" alt="Discord" /></a>
+  <a href="https://discord.gg/paperclipai"><img src="https://img.shields.io/badge/discord-join-7289da" alt="Discord" /></a>
 </p>
 
 <br/>
@@ -32,7 +32,7 @@
 
 **如果说 OpenClaw 是一名「员工」，那么 Paperclip 就是这家「公司」。**
 
-Paperclip 是一个 Node.js 服务端加 React 界面，用来编排一支 AI 智能体团队去经营业务。自带你的智能体，分配目标，在一个仪表盘里跟踪工作进度与成本开销。
+Paperclip 是一个 Node.js 服务端加 React 界面，用来编排一支 AI 智能体团队去经营业务。自带你的智能体，分配目标，在一个仪表盘里跟踪工作进度与成本开销。按智能体选择模型与运行时，同时把团队的任务、技能、权限与历史记录统一保存在一个地方。
 
 它看起来像个任务管理器。内核却是：组织架构图、预算、治理、目标对齐，以及智能体之间的协调。
 
@@ -56,10 +56,14 @@ Paperclip 是一个 Node.js 服务端加 React 界面，用来编排一支 AI �
     <td align="center"><img src="https://raw.githubusercontent.com/paperclipai/paperclip/master/doc/assets/logos/cursor.svg" width="32" alt="Cursor" /><br/><sub>Cursor</sub></td>
     <td align="center"><img src="https://raw.githubusercontent.com/paperclipai/paperclip/master/doc/assets/logos/bash.svg" width="32" alt="Bash" /><br/><sub>Bash</sub></td>
     <td align="center"><img src="https://raw.githubusercontent.com/paperclipai/paperclip/master/doc/assets/logos/http.svg" width="32" alt="HTTP" /><br/><sub>HTTP</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/paperclipai/paperclip/master/ui/public/brands/apps/github-copilot.svg" width="32" alt="GitHub Copilot" /><br/><sub>GitHub<br/>Copilot</sub></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/paperclipai/paperclip/master/ui/public/brands/apps/antigravity.svg" width="32" alt="Google Antigravity" /><br/><sub>Google<br/>Antigravity</sub></td>
   </tr>
 </table>
 
 <em>只要它能接收心跳信号，就算被录用。</em>
+
+自定义流程、HTTP 端点与外部适配器包可进一步扩展名单。详见[适配器概览](https://docs.paperclip.ing/reference/adapters/overview/)。
 
 </div>
 
@@ -90,9 +94,9 @@ Paperclip 是一个 Node.js 服务端加 React 界面，用来编排一支 AI �
 | 支柱 | 面向人群 | 覆盖内容 |
 | --- | --- | --- |
 | **智能体任务管理器** — 你声明意图，智能体去执行，你验收产出。 | 所有人，日常使用 | 任务、审批与复核关卡 · 主动协作的智能体同事 · 可审计的例程与工作流 · 通过 diff、截图与测试来验收 |
-| **智能体组织架构图** — 为人与智能体设定角色、权限与边界。 | 管理者 | 人 + 智能体混合的组织架构图 · 职责、委派、专业化分工 · 治理：谁能做什么 · 作用域隔离的密钥与公司边界 |
-| **智能体员工培训** — 设计、训练并评估你的 AI 员工。 | 赋能者 | Skill Studio 与全公司共享的技能 · 评估与已保存的测试运行 · 主动学习闭环与质量指标 · 智能体的绩效评审 |
-| **智能体操作系统** — 让工作真正跑起来的基础设施。 | IT 与平台 | 跨供应商运行时：任意模型、任意智能体 · 沙箱化、集成与 MCP 服务器 · SSO、GRC、RBAC 与成本管控 · 数据隐私、内部链路追踪采集、数据价值复利 |
+| **智能体组织架构图** — 为人与智能体设定角色、权限与边界。 | 管理者 | 人 + 智能体混合的组织架构图 · 职责、委派、专业化分工 · 治理：谁能做什么 · 作用域隔离的密钥与公司边界 · 连接权限与责任用户身份 |
+| **智能体员工培训** — 设计、训练并评估你的 AI 员工。 | 赋能者 | Skill Studio 与全公司共享的技能 · 评估与已保存的测试运行 · 主动学习闭环与质量指标 · 智能体的绩效评审 · 已保存的测试输入 · 技能版本历史与恢复 · 可复用的团队模板 |
+| **智能体操作系统** — 让工作真正跑起来的基础设施。 | IT 与平台 | 跨供应商运行时：任意模型、任意智能体 · 沙箱化、集成与 MCP 服务器 · SSO、GRC、RBAC 与成本管控 · 数据隐私、内部链路追踪采集、数据价值复利 · 个人与共享的应用连接 · 运行历史与可选追踪 |
 
 <br/>
 
@@ -106,31 +110,31 @@ Paperclip 是一个 Node.js 服务端加 React 界面，用来编排一支 AI �
 </td>
 <td align="center" width="33%">
 <h3>🎯 目标对齐</h3>
-每个任务都能回溯到组织的使命。智能体清楚自己要做什么、为什么做。
+把任务与项目链接到组织目标。智能体获得工作背后的目标上下文。
 </td>
 <td align="center" width="33%">
 <h3>💓 心跳机制</h3>
-智能体按日程唤醒，检查工作并执行。委派关系在组织架构图中上下流转。
+智能体为指派的工作、后续消息或已配置的日程而唤醒。委派关系在组织架构图中上下流转。
 </td>
 </tr>
 <tr>
 <td align="center">
 <h3>💰 成本管控</h3>
-每个智能体有月度预算。一旦触顶就停止。杜绝失控开销。
+公司、智能体与项目的<a href="https://docs.paperclip.ing/guides/day-to-day/costs/">预算</a>。追踪已报告的支出，获取阈值告警，在达到设定上限时暂停工作。
 </td>
 <td align="center">
 <h3>🏢 多组织</h3>
-一次部署，多个组织。数据完全隔离。一个控制平面统管你的业务组合。
+一次部署，多个组织。每个组织的任务、智能体、权限与活动历史相互独立。
 </td>
 <td align="center">
-<h3>🎫 工单系统</h3>
-每次对话都可追溯。每项决策都有解释。完整的工具调用追踪与不可篡改的审计日志。
+<h3>🎫 事项线程</h3>
+把对话、计划、阻塞项、文件与运行历史附着在工作上。把任务指派给智能体或人类。
 </td>
 </tr>
 <tr>
 <td align="center">
 <h3>🛡️ 治理</h3>
-随时审批录用、推翻战略、暂停或终止任意智能体。
+配置<a href="https://docs.paperclip.ing/guides/day-to-day/approvals/">复核与审批阶段</a>，审批录用，在需要时暂停、重新指派或终止工作。
 </td>
 <td align="center">
 <h3>📊 组织架构图</h3>
@@ -141,7 +145,51 @@ Paperclip 是一个 Node.js 服务端加 React 界面，用来编排一支 AI �
 随时随地监控并管理你的自主业务。
 </td>
 </tr>
+<tr>
+<td align="center">
+<h3>🔗 应用与连接</h3>
+<a href="https://docs.paperclip.ing/connectors/">连接服务</a>，例如 GitHub、Notion、Railway，或你自己的 MCP 服务器。把网关动作设为允许、先询问或关闭。
+</td>
+<td align="center">
+<h3>👥 共享智能体、个人账户</h3>
+选择<a href="https://docs.paperclip.ing/connectors/access-model/">谁能使用某个连接、哪些智能体可以访问它</a>。托管的 GitHub 操作可使用发起工作的那个人的账户。
+</td>
+<td align="center">
+<h3>🧠 技能与技能工作室</h3>
+安装或编写<a href="https://docs.paperclip.ing/guides/org/skills/">共享技能</a>，用已保存的输入测试，检查结果，并恢复更早的版本。
+</td>
+</tr>
+<tr>
+<td align="center">
+<h3>📅 定时例程</h3>
+按计划或通过 API / Webhook 触发<a href="https://docs.paperclip.ing/guides/projects-workflow/routines/">周期性工作</a>。每次运行都有任务、负责人与历史记录。
+</td>
+<td align="center">
+<h3>📎 产物与反馈</h3>
+查找智能体产出的<a href="https://docs.paperclip.ing/guides/day-to-day/artifacts/">文件与文档</a>。预览支持的格式，并对文档中的特定段落留言。
+</td>
+<td align="center">
+<h3>📦 开箱即用的团队</h3>
+预览并安装带有角色、技能、项目与例程的<a href="https://docs.paperclip.ing/guides/org/team-catalog/">团队</a>。选择它们的运行时，把配置变成你自己的。
+</td>
+</tr>
+<tr>
+<td align="center">
+<h3>💬 智能体聊天</h3>
+在<a href="https://docs.paperclip.ing/experimental/agent-chat/">智能体聊天</a>中与任意智能体（包括领导层）讨论目标。智能体澄清工作，把执行交接到关联任务，并把结果报告回对话。
+</td>
+<td align="center">
+<h3>🔒 私有任务与项目</h3>
+把敏感工作限制给指定的人与智能体。隐私会继承到子任务，私有项目有各自的成员列表。
+</td>
+<td align="center">
+<h3>🗂️ 数据库与记录</h3>
+为智能体提供带类型列、关系、表格与看板视图，以及每个记录对应 Markdown 页面的结构化公司状态。<em>实验性。</em>
+</td>
+</tr>
 </table>
+
+**智能体聊天**为与任意智能体（包括领导层）的持久对话提供支持，并把大量工作交接到关联任务。实验性的聊天与邮件连接器通过已配置的服务（如 Slack、Discord、Telegram、AgentMail）增加对话。实验性的**数据库与记录**在实例设置之后提供结构化的公司数据表。
 
 <br/>
 
@@ -215,7 +263,7 @@ Paperclip 是一套完整的控制平面，而非简单的封装。在你自己�
 </td>
 <td width="50%">
 
-**组织架构图与智能体** — 智能体拥有角色、头衔、汇报关系、权限与预算。适配器示例与图中对应：Claude Code、Codex、CLI 类智能体（如 Cursor/Gemini/bash）、HTTP/Webhook 类机器人（如 OpenClaw），以及外部适配器插件。只要能接收心跳信号，就算被录用。
+**组织架构图与智能体** — 智能体拥有角色、头衔、汇报关系、权限与预算。适配器示例与图中对应：Claude Code、Codex、CLI 类智能体（如 Cursor、Gemini、Copilot、Antigravity）、HTTP/Webhook 类机器人（如 OpenClaw），以及外部适配器插件。只要能接收心跳信号，就算被录用。
 
 </td>
 </tr>
@@ -300,35 +348,23 @@ Paperclip 是一套完整的控制平面，而非简单的封装。在你自己�
 
 ## 快速开始
 
-开源。自托管。无需 Paperclip 账号。
+开源。自托管。无需 Paperclip 账号。请按[引导式快速开始](https://docs.paperclip.ing/guides/getting-started/five-minute-path/)设置你的第一个智能体。
+
+### 直接让智能体帮你安装 Paperclip
+
+把[安装指南](https://docs.paperclip.ing/reference/cli/installation/)分享给你的智能体。
+
+### 或自己安装
+
+已安装 **Node.js 24.11 或更高版本**：
 
 ```bash
-curl -fsSLO https://paperclip.ing/install.sh
-curl -fsSLO https://paperclip.ing/install.sh.sha256
-if command -v sha256sum >/dev/null 2>&1; then
-  sha256sum -c install.sh.sha256
-else
-  shasum -a 256 -c install.sh.sha256
-fi
-bash install.sh
+npx paperclipai@latest onboard --yes
 ```
 
-安装器会确保系统具备 Node.js 24.11 或更高版本，在 `~/.paperclip/cli` 下安装一个受控的 Paperclip CLI，并启动交互式引导。它还可以在受支持的 Linux 与 macOS 系统上把 Paperclip 安装为后台服务。校验和能发现传输或发布环节的错误，但它与脚本同源；当你需要独立托管的来源时，请使用按发布标签或提交锁定的 GitHub 副本。
+CLI 从 npm 缓存运行；实例配置与数据会持久化在本地。
 
-如需非交互式的受控安装：
-
-```bash
-curl -fsSL https://paperclip.ing/install.sh | bash -s -- --no-prompt --no-onboard
-paperclipai onboard --yes
-```
-
-管道形式要求系统已具备受支持的 Node.js、npm 与 npx。如果需要引导安装 Node.js，请先下载并审阅 `install.sh` 再运行，以免通过管道接受任何提权的依赖安装命令。
-
-想不永久安装任何东西就试用 Paperclip：
-
-```bash
-npx --registry https://registry.npmjs.org paperclipai onboard --yes
-```
+关于托管安装、锁定版本、canary 与 git-ref 安装、更新、回滚、服务管理与卸载，详见[安装指南](https://docs.paperclip.ing/reference/cli/installation/)。
 
 想试用一个已用 CEO 智能体初始化好的隔离手动测试实例，可以使用 `test-drive`。它始终保持在前台运行，从不安装服务，也不创建首个任务，只有在初始化成功后才打开浏览器：
 
@@ -340,7 +376,7 @@ OPENROUTER_API_KEY=... npx paperclipai test-drive \
   --model openrouter/anthropic/claude-sonnet-4.5
 ```
 
-每次不带 `--data-dir` 的运行都会获得一个独立的、保留下来的临时目录；其绝对路径会在启动时打印出来。传入 `--data-dir` 可复用同一个目录，或用 `--no-browser` 让初始化好的实例保持不打开。当从已链接的 Git worktree 中调用时，`test-drive` 还会在该 worktree 中启用任务执行。详见 [`doc/CLI.md`](https://github.com/paperclipai/paperclip/blob/master/doc/CLI.md#isolated-manual-test-drives) 了解凭证与复用行为。
+每次不带 `--data-dir` 的运行都会获得一个独立的、保留下来的临时目录；其绝对路径会在启动时打印出来。传入 `--data-dir` 可复用同一个目录，或用 `--no-browser` 让初始化好的实例保持不打开。当从已链接的 Git worktree 中调用时，`test-drive` 还会在该 worktree 中启用任务执行。详见[测试驱动指南](https://docs.paperclip.ing/reference/cli/test-drive/)了解凭证与复用行为。
 
 > **排障：私有 npm 源 `.npmrc`**
 >
@@ -355,20 +391,18 @@ OPENROUTER_API_KEY=... npx paperclipai test-drive \
 > 变通方案（跨平台；为该命令强制使用公共 npm 源）：
 >
 > ```bash
-> npx --registry https://registry.npmjs.org paperclipai onboard --yes
+> npx --registry https://registry.npmjs.org paperclipai@latest onboard --yes
 > ```
 
 该快速开始路径现在默认采用可信本地回环模式，以获得最快的首次运行体验。如果想改用认证 / 私有模式启动，请显式选择绑定预设：
 
 ```bash
-paperclipai onboard --yes --bind lan
+npx paperclipai@latest onboard --yes --bind lan
 # 或：
-paperclipai onboard --yes --bind tailnet
+npx paperclipai@latest onboard --yes --bind tailnet
 ```
 
-如果你已经配置过 Paperclip，重新运行 `onboard` 会保留现有配置。使用 `paperclipai configure` 编辑设置。
-
-关于锁定版本、canary 与 git-ref 安装、更新、回滚、服务管理与卸载，详见 [`doc/INSTALLING.md`](https://github.com/paperclipai/paperclip/blob/master/doc/INSTALLING.md)。
+如果你已经配置过 Paperclip，重新运行 `onboard` 会保留现有配置。使用 `npx paperclipai configure` 编辑设置。
 
 或手动安装：
 
@@ -379,32 +413,55 @@ pnpm install
 pnpm dev
 ```
 
-这会在 `http://localhost:3100` 启动 API 服务。内置的 PostgreSQL 数据库会自动创建——无需任何配置。
+这会在 `http://localhost:3100` 启动 UI 与 API。内置的 PostgreSQL 数据库会自动创建——无需任何配置。
 
 > **环境要求：** Node.js 24.11+，pnpm 9.15+
+
+本地 Claude 与 Codex 订阅登录还需要 Python 3 以及对应供应商的 CLI 安装在 Paperclip 主机上。Docker 镜像已包含它们。
+
+源码开发在启用时还会构建原生 Paperclip Runner（自托管默认）。请安装 Rust 工具链，或把 `PAPERCLIP_RUNNER_BINARY` 设为兼容的预构建 runner。
 
 <br/>
 
 ## 常见问题
 
-**典型的部署形态是怎样的？**
-在本地，单个 Node.js 进程管理一个内置的 Postgres 与本地文件存储。生产环境则把它指向你自己的 Postgres，按需自行部署。配置好项目、智能体与目标——其余的交给智能体。
+**问：这个项目是维护着的，还是只是胡生成的？**
 
-如果你是独立开发者，可以用 Tailscale 随时随地访问 Paperclip。等需要了，再部署到比如 Vercel 上。
+**答：** Paperclip 由 [Paperclip 团队](https://paperclip.ing) 维护。我们已经合并了[超过 7500 个 pull request](https://github.com/paperclipai/paperclip/pulls?q=is%3Apr+is%3Amerged)。
 
-**我能运营多家公司吗？**
-可以。一次部署即可运行数量不限的公司，且数据完全隔离。
+<br/>
 
-**Paperclip 与 OpenClaw、Claude Code 这类智能体有何不同？**
-Paperclip 是在「使用」那些智能体。它把它们编排成一家公司——有组织架构图、预算、目标、治理与问责机制。
+**问：典型的部署形态是怎样的？**
 
-**为什么要用 Paperclip，而不是直接把 OpenClaw 接上 Asana 或 Trello？**
-智能体编排在协调「谁签出了工作」「如何维持会话」「监控成本」「建立治理」这些事上有不少门道——这些 Paperclip 都替你做好了。
+**答：** 本地环境里，单个 Node.js 进程管理一个内置的 Postgres 与本地文件存储。生产环境则把它指向你自己的 Postgres，按需自行部署。配置好项目、智能体与目标——其余的交给智能体。
+
+如需远程访问，请使用认证模式配合 Tailscale 之类的私有网络绑定，或使用 Docker 部署持久化服务端。详见[部署模式](https://docs.paperclip.ing/reference/deploy/deployment-modes/)与[Docker 指南](https://docs.paperclip.ing/reference/deploy/docker/)。
+
+<br/>
+
+**问：我能运营多家公司吗？**
+
+**答：** 可以。一次部署即可托管多个组织，数据与访问检查按公司划分作用域。
+
+<br/>
+
+**问：Paperclip 与 OpenClaw、Claude Code 这类智能体有何不同？**
+
+**答：** Paperclip 是在「使用」那些智能体。它把它们编排成一家公司——有组织架构图、预算、目标、治理与问责机制。
+
+<br/>
+
+**问：为什么要用 Paperclip，而不是直接把 OpenClaw 接上 Asana 或 Trello？**
+
+**答：** 智能体编排在协调「谁签出了工作」「如何维持会话」「监控成本」「建立治理」这些事上有不少门道——这些 Paperclip 都替你做好了。
 
 （自带工单系统已在路线图中）
 
-**智能体会持续运行吗？**
-默认情况下，智能体按既定心跳与基于事件的触发器（任务指派、@提及）运行。你也可以接入 OpenClaw 这类持续运行的智能体。智能体由你提供，Paperclip 负责协调。
+<br/>
+
+**问：智能体会持续运行吗？**
+
+**答：** 智能体为指派的工作与后续消息而唤醒。可选的定时心跳可让它们周期性检查工作；例程按自身日程创建周期性任务。你也可以连接外部运行的智能体，如 OpenClaw。仅 @ 提及并不会指派工作或唤醒另一个智能体。
 
 <br/>
 
@@ -442,7 +499,8 @@ pnpm db:migrate       # 应用迁移
 - ✅ 更完善的预算
 - ✅ 智能体评审与审批
 - ✅ 多人类用户
-- ✅ 云端 / 沙箱智能体（e2b、Cloudflare、Daytona、Modal、Novita、自托管 Kubernetes）
+- ✅ 私有任务与项目
+- ✅ 云端 / 沙箱智能体（e2b、Cloudflare、Daytona、Modal、Novita、boxd、exe.dev、自托管 Kubernetes）
 - ✅ 产物与工作成果
 - ✅ 深度规划（规划模式、带版本的计划、计划审批）
 - ✅ 强制结果（看门狗、恢复动作、复核关卡）
@@ -451,16 +509,24 @@ pnpm db:migrate       # 应用迁移
 - ✅ 活动日志与行为归因
 - ✅ 自愈运行与自动恢复
 - ✅ 智能体评估与反馈
-- ⚪ 记忆 / 知识
+- ✅ 关联应用
+- ✅ 个人与共享的 AI 账户
+- ✅ 共享智能体使用个人 GitHub 身份
+- ✅ 技能版本历史与恢复
+- ✅ 文档评论与修订历史
+- ✅ 公司级搜索
+- ✅ 多模型与多运行时团队
+- 🟡 记忆 / 知识
+- 🟡 数据库与记录
+- 🟡 语音通话（Speko）
 - ⚪ MAXIMIZER 模式
 - ⚪ 工作队列
 - ⚪ 自组织
 - ⚪ 自动组织学习
-- ⚪ CEO 聊天
-- 🟡 云端部署（多租户隔离与公司导入 / 导出已上线）
+- ✅ 智能体聊天（含 CEO 聊天）
+- 🟡 云端部署
 - ⚪ 桌面应用
 - ⚪ 自带工单系统（以 Asana / Linear / Jira 作为接入点）
-- ⚪ 关联应用（一键集成，例如 Vercel）
 
 这是精简版路线图预览。完整路线图详见 [ROADMAP.md](https://github.com/paperclipai/paperclip/blob/master/ROADMAP.md)。
 

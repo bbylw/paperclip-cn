@@ -36,6 +36,8 @@ export const agentRuntimes = [
   { name: 'Cursor', logo: '/images/logos/cursor.svg' },
   { name: 'Bash', logo: '/images/logos/bash.svg' },
   { name: 'HTTP', logo: '/images/logos/http.svg' },
+  { name: 'GitHub Copilot', logo: '/images/logos/github-copilot.svg' },
+  { name: 'Google Antigravity', logo: '/images/logos/antigravity.svg' },
 ] as const satisfies readonly AgentRuntime[];
 
 /** 「适合你」的判断清单（markdown ** 强调） */

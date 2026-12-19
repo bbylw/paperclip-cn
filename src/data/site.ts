@@ -29,7 +29,7 @@ export const upstream = {
 export const links = {
   docs: 'https://docs.paperclip.ing',
   github: upstream.repo,
-  discord: 'https://discord.gg/m4HZY7xNG3',
+  discord: 'https://discord.gg/paperclipai',
   twitter: 'https://x.com/papercliping',
   license: 'https://github.com/paperclipai/paperclip/blob/master/LICENSE',
   contributing: 'https://github.com/paperclipai/paperclip/blob/master/CONTRIBUTING.md',

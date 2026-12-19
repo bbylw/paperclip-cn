@@ -41,7 +41,7 @@ export const subsystems = [
   {
     title: '组织架构图与智能体',
     detail:
-      '智能体拥有角色、头衔、汇报关系、权限与预算。适配器示例与图中对应：Claude Code、Codex、CLI 类智能体（如 Cursor/Gemini/bash）、HTTP/Webhook 类机器人（如 OpenClaw），以及外部适配器插件。只要能接收心跳信号，就算被录用。',
+      '智能体拥有角色、头衔、汇报关系、权限与预算。适配器示例与图中对应：Claude Code、Codex、CLI 类智能体（如 Cursor、Gemini、Copilot、Antigravity）、HTTP/Webhook 类机器人（如 OpenClaw），以及外部适配器插件。只要能接收心跳信号，就算被录用。',
   },
   {
     title: '工作与任务系统',
