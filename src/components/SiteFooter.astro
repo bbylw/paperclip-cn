@@ -10,14 +10,6 @@ const community = [
   { label: 'awesome-paperclip', href: links.awesome },
 ];
 
-const resources = [
-  { label: '文档', href: links.docs },
-  { label: '安装指南', href: links.installing },
-  { label: '开发指南', href: links.developing },
-  { label: 'CLI 参考', href: links.cli },
-  { label: '许可证', href: links.license },
-];
-
 const year = new Date().getFullYear();
 ---
 
@@ -26,9 +18,9 @@ const year = new Date().getFullYear();
     {/*
       原来是 3 列（1.4fr / 1fr / 1fr）且全部左对齐，右半边约 70% 是空的：
       导航列文字只占 56px，社区列结束于 x=1150，右侧再空 170px。
-      现在改成 4 列等宽，三列统一为无注释的单行链接。
+      现在只保留社区列：描述 + 社区链接。移动端单列，桌面端两列。
     */}
-    <div class="grid gap-6 sm:gap-10 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="grid gap-6 sm:gap-10 lg:grid-cols-2">
       <div class="sm:col-span-2 lg:col-span-1">
         <div class="flex items-center gap-2.5">
           <span class="grid size-8 place-items-center rounded-lg bg-ink-850 ring-1 ring-ink-700">
@@ -44,26 +36,6 @@ const year = new Date().getFullYear();
           <span class="chip">自托管优先</span>
         </div>
       </div>
-
-      <nav aria-label="资源链接">
-        <h2 class="text-sm font-medium text-ink-100">资源</h2>
-        <ul class="mt-4 space-y-0.5">
-          {
-            resources.map((item) => (
-              <li>
-                <a
-                  href={item.href}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  class="flex min-h-11 items-center text-sm text-ink-300 transition-colors hover:text-brand-300"
-                >
-                  {item.label}
-                </a>
-              </li>
-            ))
-          }
-        </ul>
-      </nav>
 
       <nav aria-label="社区链接">
         <h2 class="text-sm font-medium text-ink-100">社区</h2>
